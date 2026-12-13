@@ -1,5 +1,5 @@
 <img src="https://img.shields.io/badge/Jogo%20de%20Sobreviv%C3%AAncia-d32f2f" alt="Jogo de Sobrevivência"> <img src="https://img.shields.io/badge/Horror-800020" alt="Horror"> <img src="https://img.shields.io/badge/Mist%C3%A9rio-4a148c" alt="Mistério">
-<img alt="caleido" src="https://github.com/user-attachments/assets/7a9fd0f5-940c-4ed8-a063-48324bb99c7e" />
+<img alt="capa_caleido" src="https://github.com/user-attachments/assets/1cbea653-e0dd-4790-9832-c14f418746d4" />
 
 <h4>"Jogos mortais e similares são um gênero bastante popular ultimamente... todo mundo já deve ter visto pelo menos um desses em um mangá ou algo assim. Elas podem ter pensado... que esse tipo de coisa está ficando meio idiota e fora de moda hoje em dia, mas... dessa vez são suas próprias vidas em risco."</h4>
 <br>
@@ -12,8 +12,8 @@
 
 <h3>Progresso</h3>
 <pre>
-Tradução: [▓▓▓▓░░░░░░] 45%
-Gráficos: [▓▓▓▓▓▓░░░░] 60%
+Tradução: [▓▓▓▓▓▓░░░░] 60%
+Gráficos: [▓▓▓▓▓▓▓▓░░] 80%
 Revisão:  [░░░░░░░░░░] 00%
 </pre>
 <br>
@@ -22,6 +22,7 @@ Revisão:  [░░░░░░░░░░] 00%
 <p>A ser anunciado.</p>
 <br>
 
+<img alt="caleido" src="https://github.com/user-attachments/assets/7a9fd0f5-940c-4ed8-a063-48324bb99c7e" />
 <img alt="cale01" src="https://github.com/user-attachments/assets/083baa41-b905-4ae3-a67f-bb5d5f723927" />
 <img alt="cale02" src="https://github.com/user-attachments/assets/ebe96ae9-1a0a-4870-9964-eed16c0096a9" />
 <img alt="cale03" src="https://github.com/user-attachments/assets/32199810-2e84-4447-b415-7f0c12cbe4dd" />
@@ -67,5 +68,5 @@ Revisão:  [░░░░░░░░░░] 00%
 
 
 <hr>
-<p><small>Última atualização: 06/11/2026.</small></p>
+<p><small>Última atualização: 13/12/2026.</small></p>
 <p><small>Kikachan Games (Desde 2024) <a href="https://kikachangames.github.io/projetos/">Projetos</a> - <a href="https://twitter.com/kikachangames/" target="_blank">X</a> - <a href="https://discord.gg/jsm8yKtu2E" target="_blank">Discord</a> - <a href="https://kikachan-games.itch.io/" target="_blank">Itch</a></small></p>
